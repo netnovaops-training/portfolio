@@ -35,8 +35,10 @@ def load_toolbox(path):
 def clean_body(text):
     """Drop the frontmatter, instruction comments and the first heading."""
     text = text.replace("\r\n", "\n")
-    if text.startswith("---\n"):
-        text = text[text.find("\n---\n", 3) + 5:]
+    # Outcome: only a properly closed frontmatter block is removed. The old find()+5 code
+    # returned -1 when the closing "---" was missing or ended the file, so it chopped the
+    # wrong characters and leaked the frontmatter into the public copy.
+    text = re.sub(r"\A---\n.*?\n---[ \t]*(?:\n|\Z)", "", text, count=1, flags=re.DOTALL)
     text = re.sub(r"<!--.*?-->\n?", "", text, flags=re.DOTALL)
     text = re.sub(r"\A\s*# [^\n]*\n", "", text)
     return text.strip() + "\n"
@@ -96,10 +98,18 @@ def main(argv):
 
     work = ROOT / "work"
     keep = {"README.md"}
+    unique = []
     for e in shown:
         name = Path(e["path"]).name
+        # Outcome: two entries with one file name (or one called README.md) used to overwrite
+        # each other or the index silently; now the later one is skipped with a message.
+        if name in keep:
+            print(f"skipped (file name already used in work/): {e['path']}")
+            continue
         keep.add(name)
+        unique.append(e)
         write(work / name, render_entry(bi, e, toolbox))
+    shown = unique  # the list, lessons and README below only mention what was really copied
     for old in work.glob("*.md") if work.exists() else []:
         if old.name not in keep:
             old.unlink()
