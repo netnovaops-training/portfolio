@@ -1,6 +1,6 @@
-# Jun's Garden — case study
+# Garden for All — case study
 
-The engineering behind [Jun's Garden](../README.md#juns-garden--self-hosted-website-packaged-for-someone-else-to-run):
+The engineering behind [Garden for All](../README.md#juns-garden--self-hosted-website-packaged-for-someone-else-to-run):
 a self-hosted web app and its release and security pipeline. Each item has a plain
 summary and a short engineering note. The public proof is the
 repository **[netnovaops-training/garden-for-all](https://github.com/netnovaops-training/garden-for-all)**.

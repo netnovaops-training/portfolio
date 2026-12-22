@@ -1,15 +1,15 @@
 # Jason A. Gibson
 
-**Working toward an infrastructure / systems engineering role.**
+**Working toward a junior security analyst role.** · Website: [jasonagibson.com/portfolio](https://jasonagibson.com/portfolio/)
 I build and run my own systems, break them on purpose, fix them, and write down what I learned.
 
-CompTIA **Security+** · Studying for Network+ / CCNA and Linux+
+CompTIA **Security+** · **A+** · MS Digital Forensics and Cybersecurity (in progress) · Studying for Network+ / CCNA and Linux+
 
 ---
 
 ## Projects
 
-### Jun's Garden — self-hosted website, packaged for someone else to run
+### Garden for All — self-hosted website, packaged for someone else to run
 [Case study](case-studies/juns-garden.md) · [Code](https://github.com/netnovaops-training/garden-for-all)
 
 A complete garden website (plant catalogue, blog, garden tools, Android app) that I
@@ -46,8 +46,8 @@ _My newest finished work appears here automatically._
 |---|---|
 | **Networking** | [ssh, curl, dig](https://github.com/netnovaops-training/Toolbox/tree/main/learn/01-network-connect) · [tcpdump, nmap](https://github.com/netnovaops-training/Toolbox/tree/main/learn/02-network-capture-and-scan) |
 | **Linux** | [shell and files](https://github.com/netnovaops-training/Toolbox/tree/main/learn/03-shell-and-files) · [system and performance](https://github.com/netnovaops-training/Toolbox/tree/main/learn/05-system-and-performance) |
-| **Containers** | [Jun's Garden](case-studies/juns-garden.md) · [fixing a volume permission error](https://github.com/netnovaops-training/Toolbox/blob/main/knowledge/troubleshooting/2026-10-15-container-volume-permission-denied.md) |
-| **Security** | Security+ · [delivery and CI security in Jun's Garden](case-studies/juns-garden.md) |
+| **Containers** | [Garden for All](case-studies/juns-garden.md) · [fixing a volume permission error](https://github.com/netnovaops-training/Toolbox/blob/main/knowledge/troubleshooting/2026-10-15-container-volume-permission-denied.md) |
+| **Security** | Security+ · [delivery and CI security in Garden for All](case-studies/juns-garden.md) |
 | **Automation** | [GitHub Actions in Toolbox](https://github.com/netnovaops-training/Toolbox/tree/main/.github/workflows) · [this repo's sync job](.github/workflows/sync-from-toolbox.yml) |
 | **Git** | [branch and pull request workflow](https://github.com/netnovaops-training/Toolbox/blob/main/knowledge/projects/2026-10-15-add-branches-to-flow.md) |
 
